@@ -28,7 +28,7 @@
     "next15": "npm:next@15.5.20",
     "next16": "npm:next@16.2.10",
     "prettier": "3.9.4",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "wireit": "0.14.13"
   },
   "engines": {
